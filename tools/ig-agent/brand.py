@@ -1,4 +1,3 @@
-python
 """Tokens de marca de Corvus Talent.
 Cuando llegue el branding del diseñador, cambiá SOLO este archivo."""
 import os

@@ -1,4 +1,3 @@
-python
 """Agente de contenido IG de Corvus Talent.
 
   python agent.py generar --tipo carrusel --tema "4 errores en tu CV de IT"

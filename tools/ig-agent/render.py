@@ -1,4 +1,3 @@
-python
 """Render de slides 1080x1080 con los tokens de brand.py.
 No dibuja emojis: la fuente no los tiene."""
 import os

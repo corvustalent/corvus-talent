@@ -1,0 +1,15 @@
+json
+{
+  "tipo": "carrusel",
+  "tema": "Errores en tu CV de IT",
+  "slides": [
+    {"rol": "portada", "kicker": "CV · IT", "titulo": "4 errores en tu CV de IT que te cuestan la entrevista", "acento": "te cuestan la entrevista", "subtitulo": "Revisalos antes de tu próxima postulación."},
+    {"rol": "contenido", "numero": "01", "kicker_izq": "ERROR 01", "titulo": "Stack sin contexto", "acento": "sin contexto", "parrafo": "Listar tecnologías no alcanza. El reclutador necesita ver en qué proyecto las usaste y con qué resultado.", "card": {"titulo": "Mal", "cuerpo": "Python, SQL, AWS, Docker, Scrum.", "color": "rojo"}},
+    {"rol": "contenido", "numero": "02", "kicker_izq": "ERROR 02", "titulo": "Logros sin números", "acento": "sin números", "parrafo": "Decir que mejoraste procesos no dice nada. Cuánto, cuántos y en qué plazo sí.", "card": {"titulo": "Bien", "cuerpo": "Redujo el time-to-hire de 45 a 28 días.", "color": "verde"}},
+    {"rol": "contenido", "numero": "03", "kicker_izq": "ERROR 03", "titulo": "Un CV para todo", "acento": "para todo", "parrafo": "Un CV genérico pasa mal el filtro del ATS. Ajustá palabras clave a cada oferta.", "card": {"titulo": "Tip", "cuerpo": "Copiá las skills exactas de la oferta cuando sean ciertas.", "color": "slate"}},
+    {"rol": "contenido", "numero": "04", "kicker_izq": "ERROR 04", "titulo": "Sin enlace a tu trabajo", "acento": "enlace", "parrafo": "Un repositorio, un portfolio o un caso documentado dan credibilidad en segundos."},
+    {"rol": "cierre", "titulo": "Tu CV es tu primera entrevista", "acento": "primera entrevista", "texto": "Revisalo con ojos de reclutador antes de enviarlo.", "cta": "¿Querés que revisemos tu CV? Escribinos por DM y te damos feedback gratis en las primeras 24hs."}
+  ],
+  "caption": "¿Tu CV pasa el filtro o queda en el cajón?\n\n01 → Listá tecnologías con contexto.\n02 → Cuantificá tus logros.\n03 → Adaptá el CV a cada oferta.\n04 → Sumá un enlace a tu trabajo.\n\n🔖 Guardá este carrusel para revisar tu CV antes de postularte.\n\n¿Querés que revisemos tu CV? Escribinos por DM y te damos feedback gratis en las primeras 24hs.\n📩 corvus.talent@gmail.com",
+  "hashtags": ["#CV", "#LinkedIn", "#BúsquedaLaboral"]
+}
